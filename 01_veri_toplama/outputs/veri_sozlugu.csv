@@ -1,0 +1,6 @@
+﻿alan,aciklama,topsis_yonu
+toplam_yolcu,Ağustos 2024 toplu ulaşım verisindeki number_of_passenger toplamı.,Talep/yoğunluk yoruma göre fayda veya maliyet olabilir.
+benzersiz_hat_sayisi,Ulaşım türü için gözlenen farklı line_name sayısı.,Fayda; daha çok hat daha geniş erişim demektir.
+konfor_proxy_yolcu_hat_saat,Toplam yolcu / gün / saat / hat sayısı. Doluluk için yaklaşık göstergedir.,Maliyet; daha düşük değer daha konforlu kabul edilebilir.
+ortalama_hiz_km_saat,Ocak 2025 trafik yoğunluk verisindeki AVERAGE_SPEED ortalaması.,Fayda; daha yüksek hız daha kısa seyahat süresi anlamına gelir.
+arac_gozlemi_geohash_saat,Özel araç için toplam NUMBER_OF_VEHICLES / gün / saat / geohash.,Maliyet; daha yüksek değer daha yoğun trafik demektir.
